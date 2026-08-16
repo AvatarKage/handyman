@@ -1,0 +1,25 @@
+{
+  "pack": {
+    "pack_format": 107.1,
+    "supported_formats": [71, 999],
+    "min_format": 71,
+    "max_format": 999,
+    "description": "A simple quality of life datapack that adds interactive block features like fence stripping, breaking wall connections, and trimming mossy blocks."
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "overlay_1_21_5",
+        "formats": [71, 81],
+        "min_format": 71,
+        "max_format": 81
+      },
+       {
+        "directory": "overlay_1_21_9",
+        "formats": [88.0, 101.1],
+        "min_format": 88.0,
+        "max_format": 101.1
+      }
+    ]
+  }
+}
